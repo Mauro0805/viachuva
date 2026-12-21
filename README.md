@@ -1,5 +1,7 @@
 # ViaChuva
 
+**[Open the interactive demo](https://mauro0805.github.io/viachuva/)** · Select **PT-BR** to switch languages in place.
+
 [Português](#português)
 
 ## English
@@ -31,6 +33,8 @@ Both periods use the **21 Dec 2026** file from [ARTESP](https://dadosabertos.art
 [Method](DECISIONS.md) · [Acceptance](REQUIREMENTS.md) · [Next steps](PLANS.md). Counts support inspection planning. Traffic exposure, reporting coverage and rainfall are uncontrolled, so these results cannot establish risk or predict closures.
 
 ## Português
+
+**[Abrir a demonstração interativa](https://mauro0805.github.io/viachuva/)** · Selecione **PT-BR** para ver o painel em português na mesma página.
 
 **Onde os alagamentos mais interromperam o tráfego nas rodovias concedidas de São Paulo?** A SP-300 liderou em IDs por rodovia. O trecho com mais registros ficou na SP-342, em São João da Boa Vista.
 
