@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" fill="none">
+  <defs>
+    <pattern id="rain" width="93" height="86" patternUnits="userSpaceOnUse">
+      <path stroke="#789ac2" stroke-width="1.25" d="M21 5 11 26 M75 26 62 54 M47 57 40 72 M95 69 89 82 M2 69 0 73"/>
+    </pattern>
+    <g id="post" stroke="#183662" stroke-width="3">
+      <path d="M0 0v-77m-14 11h28m-24-6v6m20-6v6"/>
+    </g>
+    <g id="rail" stroke="#112644" stroke-width="6"><path d="M0 0v30"/></g>
+    <g id="tree" fill="#204e85"><path d="M0 0v-24q-12 1-10-12-9-5 0-14-2-8 6-9 9-22 13 3 11 5 5 16 8 20-10 17L3 0Z"/></g>
+  </defs>
+  <!-- Foothills and overhead lines -->
+  <path fill="#c5d7ec" d="m35 206 89-37 26 1 40-28 31-5 65-43 23 2 47-20 25 5 53 30 27-10 21 5 46-29 18 1 76-46 58 12v204H35Z"/>
+  <path fill="#97b5da" d="m69 218 117-57 38 5 59-24 25 1 56-28 63 16 52-11 28 5 59-12 90-38 24 4v146Z"/>
+  <path fill="#6994c5" d="m196 211 74-34 32-4 20-14 34 4 61-18 24 4 47-15 36 4 86-21 70 2v101Z"/>
+  <path fill="url(#rain)" d="M226 0H680V188H65Z"/>
+  <g stroke="#244576" stroke-width="1.2">
+    <path d="M100 0Q131 80 202 103q56 38 117 33 34 21 68 16l45 12M134 0q27 69 88 103 47 35 109 33 32 20 63 16l41 12"/>
+  </g>
+  <use href="#post" transform="translate(212 175)"/>
+  <use href="#post" transform="translate(325 178) scale(.58)"/>
+  <use href="#post" transform="translate(390 177) scale(.35)"/>
+  <path fill="#204e85" d="m102 212 77-22 26-4 19-8 17 1 22-7 38 6 33-11 40 9 42-6 71-2 53-18 68 2 72-38v97Z"/>
+  <use href="#tree" transform="translate(602 166) scale(.86)"/>
+  <use href="#tree" transform="translate(631 161) scale(1.2)"/>
+  <use href="#tree" transform="translate(253 184) scale(.55)"/>
+  <use href="#tree" transform="translate(274 187) scale(.8)"/>
+  <use href="#tree" transform="translate(292 189) scale(.43)"/>
+  <!-- Water and reflected light -->
+  <path fill="#457ab9" d="M0 241 212 183l468-4v151H0Z"/>
+  <path stroke="#b8d6ef" stroke-width="3" d="M29 245h98m-48-15h143m-65-17h123m-50-12h75m207 2h94m6 0h50m-83 18h101m-77 12h42m-125 27h95m19 8h46m-107 30h91"/>
+  <path stroke="#193e76" stroke-width="6" d="M0 271h100m450-27h91m-84 37h84m-28 33h67m-17-73h17"/>
+  <!-- Two lanes converge beyond the bend -->
+  <path fill="#132c50" d="M0 330v-61c143-59 511-67 436-101h26q70 14 55 45-11 26 93 117Z"/>
+  <path fill="#244d83" d="M47 330c116-108 465-117 406-159 62 31-51 52 13 159Z"/>
+  <path stroke="#e9f1f7" stroke-width="4" d="M-17 300C112 220 523 202 441 169m17 0c105 27-45 36 102 161"/>
+  <path fill="#fff" d="m112 330 49-29 31 1-45 28zm100-53 47-15 17 1-44 14zm96-30 36-10h10l-31 10zm66-19 28-9h7l-26 9zm44-15 19-8h5l-17 8zm29-13 11-7h4l-10 7zm15-12 1-6h3v5z"/>
+  <path stroke="#91bce4" stroke-width="2" d="m272 328 78-46m-38 36 73-50m123 57-24-42M191 249l70-15m-45 15 29-9"/>
+  <g stroke="#102747" stroke-width="5"><path d="M26 242v39m65-58v34m57-43v24m45-33v22m45-30v19m37-25v17m39-23v17m38-23v16"/></g>
+  <path stroke="#102747" stroke-width="9" d="M0 255q102-42 374-66"/>
+  <path stroke="#cedff1" stroke-width="3" d="M0 250q102-42 375-64"/>
+  <path fill="#fbbb35" d="M20 237h12v9H20zm66-17h10v7H86zm57-13h9v6h-9zm46-9h8v6h-8zm45-7h7v5h-7z"/>
+  <path stroke="#102747" stroke-width="9" d="m523 199 157 82"/>
+  <use href="#rail" x="645" y="263"/><use href="#rail" x="593" y="235"/><use href="#rail" x="554" y="215"/>
+  <path stroke="#cee5f8" stroke-width="3" d="m523 195 157 80"/>
+  <!-- Flood warning -->
+  <path stroke="#112643" stroke-width="10" d="M556 121v117"/>
+  <path stroke="#c3d3df" stroke-width="3" d="M554 163v72"/>
+  <path fill="#ffc343" stroke="#112643" stroke-width="4" d="m556 41 65 65-65 65-65-65Z"/>
+  <path stroke="#112643" stroke-width="1.5" d="m556 48 58 58-58 58-58-58Z"/>
+  <g fill="#112643" transform="rotate(12 556 104)">
+    <path d="m525 107 3-12 11-3 8-13h23l9 14 9 3v12Zm19-15h29l-6-9h-17Z" fill-rule="evenodd"/>
+    <circle cx="538" cy="106" r="6"/><circle cx="576" cy="106" r="6"/>
+  </g>
+  <path stroke="#ffc343" stroke-width="10" d="M523 117q8-7 16 0t16 0 16 0 16 0"/>
+  <path stroke="#112643" stroke-width="4" d="M523 117q8-7 16 0t16 0 16 0 16 0m-55 9q7 5 15 0t16 0 16 0"/>
+</svg>

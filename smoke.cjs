@@ -3,7 +3,7 @@ const assert=require('node:assert/strict')
 ;(async()=>{
   const browser=await chromium.launch()
   try {
-    for(const width of [360,1280]){
+    for(const width of [320,360,412,768,1024,1280]){
       const page=await browser.newPage({viewport:{width,height:900}})
       const target=process.argv[2] || require('url').pathToFileURL(__dirname+'/docs/index.html').href
       await page.goto(target)
@@ -20,6 +20,13 @@ const assert=require('node:assert/strict')
         assert.equal(body.includes('IDs únicos'),pt)
       }
       await checkLanguage(false)
+      assert.ok(await page.locator('.hero img').evaluate(img=>img.naturalWidth>0))
+      const first=page.locator('summary').first()
+      await first.focus()
+      await page.keyboard.press('Enter')
+      assert.equal(await page.locator('details[open]').count(),1)
+      await page.keyboard.press('Space')
+      assert.equal(await page.locator('details[open]').count(),0)
       let navigations=0
       page.on('framenavigated',()=>navigations++)
       assert.equal(await page.locator('summary').count(),5)
@@ -29,6 +36,11 @@ const assert=require('node:assert/strict')
       assert.match(await page.innerText('.stats'),/26.*IDs únicos/s)
       await page.locator('summary').first().click()
       assert.match(await page.locator('article').first().innerText(),/461.0 · PROMISSÃO/)
+      await page.click('#lang')
+      await checkLanguage(false)
+      assert.equal(await page.locator('details[open]').count(),1)
+      await page.click('#lang')
+      await checkLanguage(true)
       await page.selectOption('#cut','2026-12-21')
       assert.match(await page.innerText('.stats'),/24.*IDs únicos/s)
       await page.click('#more')
