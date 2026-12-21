@@ -1,0 +1,173 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "SP300Window20261211",
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SP300Window20261211"
+                    }
+                  },
+                  "Property": "Rank"
+                }
+              },
+              "queryRef": "SP300Window20261211.Rank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SP300Window20261211"
+                    }
+                  },
+                  "Property": "Road"
+                }
+              },
+              "queryRef": "SP300Window20261211.Road"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SP300Window20261211"
+                    }
+                  },
+                  "Property": "Km range"
+                }
+              },
+              "queryRef": "SP300Window20261211.Km range"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SP300Window20261211"
+                    }
+                  },
+                  "Property": "Direction"
+                }
+              },
+              "queryRef": "SP300Window20261211.Direction"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SP300Window20261211"
+                    }
+                  },
+                  "Property": "Municipality"
+                }
+              },
+              "queryRef": "SP300Window20261211.Municipality"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SP300Window20261211"
+                    }
+                  },
+                  "Property": "IDs"
+                }
+              },
+              "queryRef": "SP300Window20261211.IDs"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SP300Window20261211"
+                    }
+                  },
+                  "Property": "Days"
+                }
+              },
+              "queryRef": "SP300Window20261211.Days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SP300Window20261211"
+                    }
+                  },
+                  "Property": "Frequency"
+                }
+              },
+              "queryRef": "SP300Window20261211.Frequency"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "SP300Window20261211"
+                  }
+                },
+                "Property": "Rank"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ARTESP  /  Flood closures  •  SP-300  •  Top 5 of 23 segments  •  26 IDs'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "position": {
+    "x": 20,
+    "y": 280,
+    "width": 860,
+    "height": 245,
+    "z": 280,
+    "tabOrder": 280
+  }
+}

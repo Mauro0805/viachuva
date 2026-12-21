@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ViaChuva · São Paulo</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1040px;padding:0 5% 40px;background:#f3f5ef;color:#123536;font:16px/1.45 system-ui}
+header,nav,footer,summary,.stats{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:22px 0;border-bottom:1px solid #bdceca}
+strong{font-size:23px;letter-spacing:-1px}strong:before{content:'///';color:#007a70;margin-right:8px}
+button,select,a{font:inherit;color:#00675f}button,select{background:white;padding:8px 12px;border-radius:7px;border:1px solid #aac1b9;cursor:pointer}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.06;letter-spacing:-.045em;max-width:790px;margin:30px 0 15px}
+nav{margin:26px 0 15px}label{display:grid;gap:5px;font-size:14px;font-weight:600}
+.stats{background:#103d40;color:white;padding:18px 24px;border-radius:12px;justify-content:space-between}
+.stats b{font-size:29px;color:#aff4cf;margin-right:8px}
+details{background:white;border-bottom:1px solid #d8e3de}summary{padding:14px;cursor:pointer;display:grid;grid-template-columns:24px 2fr 1fr 75px 75px 14px}
+summary:after{content:'+'}details[open] summary:after{content:'−'}summary:hover{background:#e7f4ed}
+i{background:#e1eee8;border-radius:6px;overflow:hidden}i span{display:block;height:11px;background:#008575}
+small{display:block;color:#476161}article{padding:0 20px 15px;font:14px/1.8 monospace;overflow-wrap:anywhere}
+h2{margin-bottom:4px;font-size:21px}p{color:#395858}#more{margin-top:14px}
+@media(max-width:680px){summary{grid-template-columns:16px 1fr 53px 53px 10px;font-size:13px;gap:6px;padding:12px 7px}i{display:none}.stats{gap:8px;padding:12px;font-size:13px}.stats b{display:block;font-size:23px}nav{gap:8px}select{padding:7px}footer{font-size:14px}}
+</style>
+<header><strong>ViaChuva</strong> São Paulo · BR <button id="lang">PT-BR</button></header>
+<h1></h1><p id="intro"></p>
+<nav><label><span id="period"></span><select id="cut"></select></label><label><span id="route"></span><select id="road"></select></label></nav>
+<div class="stats" aria-live="polite"></div>
+<h2></h2><p id="hint"></p><main></main><button id="more"></button><p id="note"></p>
+<footer><a href="https://dadosabertos.artesp.sp.gov.br/dataset/ocorrencias/resource/0eafd37e-8bcd-46ce-9c60-65f4858e3831">ARTESP · 21/12/2026</a><a href="segments.csv" download>CSV ↓</a><a href="https://github.com/Mauro0805/viachuva">GitHub ↗</a></footer>
+<script src="data.js"></script><script src="app.js"></script></html>

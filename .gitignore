@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env*
+local/
+.pbi/
+*.pbix
+*.pbit
+*.log
+.vscode/
+.DS_Store

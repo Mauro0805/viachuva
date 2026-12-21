@@ -1,0 +1,294 @@
+{
+  "name": "ViaChuva",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "NetworkWindow20261211",
+        "columns": [
+          {
+            "name": "Rank",
+            "sourceColumn": "Rank",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Road",
+            "sourceColumn": "Road",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Km range",
+            "sourceColumn": "Km range",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Direction",
+            "sourceColumn": "Direction",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Municipality",
+            "sourceColumn": "Municipality",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IDs",
+            "sourceColumn": "IDs",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Days",
+            "sourceColumn": "Days",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Frequency",
+            "sourceColumn": "Frequency",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "NetworkWindow20261211",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table({\"Rank\", \"Road\", \"Km range\", \"Direction\", \"Municipality\", \"IDs\", \"Days\", \"Frequency\"}, {",
+                "{1, \"SP342\", \"225 – <230\", \"LESTE\", \"SÃO JOÃO DA BOA VISTA\", 6, 4, \"██████\"},",
+                "{2, \"SP250\", \"50 – <55\", \"LESTE\", \"COTIA\", 4, 4, \"████\"},",
+                "{3, \"SP270\", \"10 – <15\", \"LESTE\", \"SÃO PAULO\", 4, 3, \"████\"},",
+                "{4, \"SP270\", \"555 – <560\", \"OESTE\", \"REGENTE FEIJÓ\", 3, 3, \"███\"},",
+                "{5, \"SP300\", \"460 – <465\", \"LESTE\", \"PROMISSÃO\", 3, 3, \"███\"}",
+                "})"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "SP300Window20261211",
+        "columns": [
+          {
+            "name": "Rank",
+            "sourceColumn": "Rank",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Road",
+            "sourceColumn": "Road",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Km range",
+            "sourceColumn": "Km range",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Direction",
+            "sourceColumn": "Direction",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Municipality",
+            "sourceColumn": "Municipality",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IDs",
+            "sourceColumn": "IDs",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Days",
+            "sourceColumn": "Days",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Frequency",
+            "sourceColumn": "Frequency",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "SP300Window20261211",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table({\"Rank\", \"Road\", \"Km range\", \"Direction\", \"Municipality\", \"IDs\", \"Days\", \"Frequency\"}, {",
+                "{1, \"SP300\", \"460 – <465\", \"LESTE\", \"PROMISSÃO\", 3, 3, \"███\"},",
+                "{2, \"SP300\", \"305 – <310\", \"LESTE\", \"LENÇÓIS PAULISTA\", 2, 2, \"██\"},",
+                "{3, \"SP300\", \"80 – <85\", \"LESTE\", \"CABREÚVA\", 1, 1, \"█\"},",
+                "{4, \"SP300\", \"160 – <165\", \"LESTE\", \"JUMIRIM\", 1, 1, \"█\"},",
+                "{5, \"SP300\", \"175 – <180\", \"LESTE\", \"LARANJAL PAULISTA\", 1, 1, \"█\"}",
+                "})"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "NetworkWindow20261221",
+        "columns": [
+          {
+            "name": "Rank",
+            "sourceColumn": "Rank",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Road",
+            "sourceColumn": "Road",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Km range",
+            "sourceColumn": "Km range",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Direction",
+            "sourceColumn": "Direction",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Municipality",
+            "sourceColumn": "Municipality",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IDs",
+            "sourceColumn": "IDs",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Days",
+            "sourceColumn": "Days",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Frequency",
+            "sourceColumn": "Frequency",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "NetworkWindow20261221",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table({\"Rank\", \"Road\", \"Km range\", \"Direction\", \"Municipality\", \"IDs\", \"Days\", \"Frequency\"}, {",
+                "{1, \"SP342\", \"225 – <230\", \"LESTE\", \"SÃO JOÃO DA BOA VISTA\", 5, 3, \"█████\"},",
+                "{2, \"SP250\", \"50 – <55\", \"LESTE\", \"COTIA\", 4, 4, \"████\"},",
+                "{3, \"SP270\", \"10 – <15\", \"LESTE\", \"SÃO PAULO\", 4, 3, \"████\"},",
+                "{4, \"SP270\", \"555 – <560\", \"OESTE\", \"REGENTE FEIJÓ\", 3, 3, \"███\"},",
+                "{5, \"SP300\", \"460 – <465\", \"LESTE\", \"PROMISSÃO\", 3, 3, \"███\"}",
+                "})"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "SP300Window20261221",
+        "columns": [
+          {
+            "name": "Rank",
+            "sourceColumn": "Rank",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Road",
+            "sourceColumn": "Road",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Km range",
+            "sourceColumn": "Km range",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Direction",
+            "sourceColumn": "Direction",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Municipality",
+            "sourceColumn": "Municipality",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IDs",
+            "sourceColumn": "IDs",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Days",
+            "sourceColumn": "Days",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Frequency",
+            "sourceColumn": "Frequency",
+            "dataType": "string",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "SP300Window20261221",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "#table({\"Rank\", \"Road\", \"Km range\", \"Direction\", \"Municipality\", \"IDs\", \"Days\", \"Frequency\"}, {",
+                "{1, \"SP300\", \"460 – <465\", \"LESTE\", \"PROMISSÃO\", 3, 3, \"███\"},",
+                "{2, \"SP300\", \"305 – <310\", \"LESTE\", \"LENÇÓIS PAULISTA\", 2, 2, \"██\"},",
+                "{3, \"SP300\", \"80 – <85\", \"LESTE\", \"CABREÚVA\", 1, 1, \"█\"},",
+                "{4, \"SP300\", \"160 – <165\", \"LESTE\", \"JUMIRIM\", 1, 1, \"█\"},",
+                "{5, \"SP300\", \"175 – <180\", \"LESTE\", \"LARANJAL PAULISTA\", 1, 1, \"█\"}",
+                "})"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
